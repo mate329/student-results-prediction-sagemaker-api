@@ -1,0 +1,7 @@
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/*.pkl
+**/cdk.out
+**/.DS_Store
+**/aws/model.tar.gz
